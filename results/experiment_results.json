@@ -1,0 +1,176 @@
+[
+  {
+    "deviation_from_ideal": 0.011757812500000853,
+    "duration_sec": 0.035982333,
+    "experiment": "avalanche_effect",
+    "function": "SHA-256",
+    "input_len_bytes": 1024,
+    "mean_change_percent": 49.9882421875,
+    "num_tests": 10000,
+    "std_dev_percent": 3.1555294367672593
+  },
+  {
+    "deviation_from_ideal": 0.005195312499999716,
+    "duration_sec": 0.020763958,
+    "experiment": "avalanche_effect",
+    "function": "SHA-3",
+    "input_len_bytes": 1024,
+    "mean_change_percent": 50.0051953125,
+    "num_tests": 10000,
+    "std_dev_percent": 3.146239421282447
+  },
+  {
+    "deviation_from_ideal": 0.007148437499999716,
+    "duration_sec": 0.016545917,
+    "experiment": "avalanche_effect",
+    "function": "Keccak-256",
+    "input_len_bytes": 1024,
+    "mean_change_percent": 49.9928515625,
+    "num_tests": 10000,
+    "std_dev_percent": 3.1009859820664647
+  },
+  {
+    "deviation_from_ideal": 0.0033984375000031264,
+    "duration_sec": 0.016562833,
+    "experiment": "avalanche_effect",
+    "function": "BLAKE2s",
+    "input_len_bytes": 1024,
+    "mean_change_percent": 50.0033984375,
+    "num_tests": 10000,
+    "std_dev_percent": 3.1251666046894697
+  },
+  {
+    "deviation_from_ideal": 0.008710937499998295,
+    "duration_sec": 0.012962458,
+    "experiment": "avalanche_effect",
+    "function": "BLAKE2b",
+    "input_len_bytes": 1024,
+    "mean_change_percent": 49.9912890625,
+    "num_tests": 10000,
+    "std_dev_percent": 3.1402849510308317
+  },
+  {
+    "deviation_from_ideal": 0.047539062500000284,
+    "duration_sec": 0.013719875,
+    "experiment": "avalanche_effect",
+    "function": "BLAKE3",
+    "input_len_bytes": 1024,
+    "mean_change_percent": 50.0475390625,
+    "num_tests": 10000,
+    "std_dev_percent": 3.1578422922639584
+  },
+  {
+    "chi_square_normalized": 0.5259347656250002,
+    "duration_sec": 0.004448083,
+    "experiment": "xor_distribution",
+    "function": "SHA-256",
+    "interpretation": "Отличное (равномерное)",
+    "num_strings": 10000,
+    "sample_size": 100000
+  },
+  {
+    "chi_square_normalized": 0.5225635937499998,
+    "duration_sec": 0.001035458,
+    "experiment": "xor_distribution",
+    "function": "SHA-3",
+    "interpretation": "Отличное (равномерное)",
+    "num_strings": 10000,
+    "sample_size": 100000
+  },
+  {
+    "chi_square_normalized": 0.47192054687500046,
+    "duration_sec": 0.000722209,
+    "experiment": "xor_distribution",
+    "function": "Keccak-256",
+    "interpretation": "Отличное (равномерное)",
+    "num_strings": 10000,
+    "sample_size": 100000
+  },
+  {
+    "chi_square_normalized": 0.5177147656249997,
+    "duration_sec": 0.000574208,
+    "experiment": "xor_distribution",
+    "function": "BLAKE2s",
+    "interpretation": "Отличное (равномерное)",
+    "num_strings": 10000,
+    "sample_size": 100000
+  },
+  {
+    "chi_square_normalized": 0.51489515625,
+    "duration_sec": 0.000929625,
+    "experiment": "xor_distribution",
+    "function": "BLAKE2b",
+    "interpretation": "Отличное (равномерное)",
+    "num_strings": 10000,
+    "sample_size": 100000
+  },
+  {
+    "chi_square_normalized": 0.6006289062500001,
+    "duration_sec": 0.00070025,
+    "experiment": "xor_distribution",
+    "function": "BLAKE3",
+    "interpretation": "Отличное (равномерное)",
+    "num_strings": 10000,
+    "sample_size": 100000
+  },
+  {
+    "collision_rate_percent": 5.760115202304047e-6,
+    "collisions": 72,
+    "duration_sec": 0.004773208,
+    "experiment": "collisions_truncated",
+    "function": "SHA-256",
+    "num_strings": 50000,
+    "theoretical_probability": 5.96e-6,
+    "truncate_bits": 24
+  },
+  {
+    "collision_rate_percent": 5.520110402208044e-6,
+    "collisions": 69,
+    "duration_sec": 0.003558209,
+    "experiment": "collisions_truncated",
+    "function": "SHA-3",
+    "num_strings": 50000,
+    "theoretical_probability": 5.96e-6,
+    "truncate_bits": 24
+  },
+  {
+    "collision_rate_percent": 7.120142402848058e-6,
+    "collisions": 89,
+    "duration_sec": 0.003393292,
+    "experiment": "collisions_truncated",
+    "function": "Keccak-256",
+    "num_strings": 50000,
+    "theoretical_probability": 5.96e-6,
+    "truncate_bits": 24
+  },
+  {
+    "collision_rate_percent": 7.120142402848058e-6,
+    "collisions": 89,
+    "duration_sec": 0.002639833,
+    "experiment": "collisions_truncated",
+    "function": "BLAKE2s",
+    "num_strings": 50000,
+    "theoretical_probability": 5.96e-6,
+    "truncate_bits": 24
+  },
+  {
+    "collision_rate_percent": 6.080121602432049e-6,
+    "collisions": 76,
+    "duration_sec": 0.002099208,
+    "experiment": "collisions_truncated",
+    "function": "BLAKE2b",
+    "num_strings": 50000,
+    "theoretical_probability": 5.96e-6,
+    "truncate_bits": 24
+  },
+  {
+    "collision_rate_percent": 6.640132802656053e-6,
+    "collisions": 83,
+    "duration_sec": 0.002773833,
+    "experiment": "collisions_truncated",
+    "function": "BLAKE3",
+    "num_strings": 50000,
+    "theoretical_probability": 5.96e-6,
+    "truncate_bits": 24
+  }
+]
